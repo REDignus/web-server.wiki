@@ -21,7 +21,7 @@
 ***
 
 ## 🔹   **Chi siamo?** 👥 
-* Siamo quattro studenti delle superiori del istituto Federico Caffè
+* Siamo due studenti delle superiori del istituto Federico Caffè
 
 ***
 
