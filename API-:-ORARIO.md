@@ -39,7 +39,6 @@ _*<sup>2</sup> Il parametro sarà rappresentato da un array con all'interno pres
       "date":{ ... }
    }
 ]
-
 ```
 
 ## Significato
