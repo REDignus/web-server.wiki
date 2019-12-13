@@ -1,7 +1,5 @@
 ***
 ## 1. [Home](https://github.com/habby1337/REDignus/wiki)
-* [Come installare](https://github.com/habby1337/REDignus/wiki/Come-installare-il-software)
-* [Richiedere una chiave](https://github.com/habby1337/REDignus/wiki/Come-ricevere-la-chiave-di-attivazione)
 
 ***
 ## 2. Informazioni
@@ -10,7 +8,7 @@
 
 ***
 ## 3. API
-* [Login](https://github.com/habby1337/REDignus/wiki/API)
+* [Login](https://github.com/REDignus/web-server/wiki/API-:-LOGIN)
 
 ***
 ## 4. Aiuto
