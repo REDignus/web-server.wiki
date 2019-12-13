@@ -1,4 +1,4 @@
-# Orario
+# Registro
 
     Request URL: https://redignus.it/api/v1/registro
 
