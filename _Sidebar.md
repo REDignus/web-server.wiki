@@ -9,8 +9,8 @@
 
 
 ***
-## 3. Developer
-* [API](https://github.com/habby1337/REDignus/wiki/API)
+## 3. API
+* [Login](https://github.com/habby1337/REDignus/wiki/API)
 
 ***
 ## 4. Aiuto
