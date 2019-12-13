@@ -3,7 +3,7 @@
 
 ***
 ## 2. Informazioni
-* [Miglioramenti](https://github.com/REDignus/web-server/wiki/Cosa-abbiamo-migliorato
+* [Miglioramenti](https://github.com/REDignus/web-server/wiki/Cosa-abbiamo-migliorato)
 
 ***
 ## 3. API
