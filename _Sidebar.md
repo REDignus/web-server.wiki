@@ -15,4 +15,4 @@
 ## 4. Aiuto
 * [Segnalazione problemi](https://github.com/REDignus/wiki/Segnalazione-di-problemi)
 * [Suggerimento nuove funzioni](https://github.com/REDignus/wiki/Suggerimento-di-nuove-funzioni)
-* [Contattaci](https://github.com/habby1337/REDignus/wiki/Contattaci)
+* [Contattaci](https://github.com/REDignus/wiki/Contattaci)
