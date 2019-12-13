@@ -9,6 +9,7 @@
 ***
 ## 3. API
 * [Login](https://github.com/REDignus/web-server/wiki/API-:-LOGIN)
+* [Orario](https://github.com/REDignus/web-server/wiki/API-:-ORARIO)
 
 ***
 ## 4. Aiuto
