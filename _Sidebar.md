@@ -10,6 +10,7 @@
 * [Login](https://github.com/REDignus/web-server/wiki/API-:-LOGIN)
 * [Registro](https://github.com/REDignus/web-server/wiki/API-:-REGISTRO)
 * [Orario](https://github.com/REDignus/web-server/wiki/API-:-ORARIO)
+* [Comunicazioni](https://github.com/REDignus/web-server/wiki/API-:-COMUNICAZIONI)
 * [Voti](https://github.com/REDignus/web-server/wiki/API-:-VOTI)
 
 ***
