@@ -3,8 +3,7 @@
 
 ***
 ## 2. Informazioni
-* [Miglioramenti](https://github.com/habby1337/REDignus/wiki/Cosa-abbiamo-migliorato)
-
+* [Miglioramenti](https://github.com/REDignus/web-server/wiki/Cosa-abbiamo-migliorato
 
 ***
 ## 3. API
@@ -13,6 +12,6 @@
 
 ***
 ## 4. Aiuto
-* [Segnalazione problemi](https://github.com/REDignus/wiki/Segnalazione-di-problemi)
-* [Suggerimento nuove funzioni](https://github.com/REDignus/wiki/Suggerimento-di-nuove-funzioni)
-* [Contattaci](https://github.com/REDignus/wiki/Contattaci)
+* [Segnalazione problemi](https://github.com/REDignus/web-server/wiki/Segnalazione-di-problemi)
+* [Suggerimento nuove funzioni](https://github.com/REDignus/web-server/wiki/Suggerimento-di-nuove-funzioni)
+* [Contattaci](https://github.com/REDignus/web-server/wiki/Contattaci)
