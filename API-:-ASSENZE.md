@@ -1,6 +1,6 @@
-# Orario
+# ASSENZE
 
-    Request URL: https://redignus.it/api/v1/oreAssenze
+    Request URL: https://redignus.it/api/v1/assenze
 
 Tipo di richiesta:
 
@@ -29,16 +29,21 @@ _*<sup>2</sup> Il parametro sarà rappresentato da un array con all'interno pres
 # RISPOSTA
 
 ```
-[
-   {
-      "schedule":[ ... ],
-      "date":{ ... }
-   },
-   {
-      "schedule":[ ... ],
-      "date":{ ... }
-   }
-]
+{
+   "tojustify":[
+      {
+         "date":"23\/11\/2019",
+         "type":"Assenza"
+      }
+   ],
+   "justified":[
+      {
+         "date":"05\/11\/2019",
+         "type":"Assenza"
+      },
+      { }
+   ]
+}
 ```
 
 ## Significato
@@ -46,7 +51,33 @@ _*<sup>2</sup> Il parametro sarà rappresentato da un array con all'interno pres
 ### Intero JSON:
  Variabile |  Descrizione | Tipo 
 --|--|--
- `schedule` |  Array contenente i dettagli del giorno | `array` 
- `date` | Informazioni sul giorno e data della settimana | `array` 
+ `tojustify` |  Contiene le assenze da giustificare| `array` 
+ `justified` | Contiene le assenze giustificate | `array` 
 
 ## 
+
+### tojustify:
+```
+"tojustify":{
+         "date":"05\/11\/2019",
+         "type":"Assenza"
+      }
+```
+ Variabile |  Descrizione | Tipo 
+--|--|--
+ `date` |  Data  | `string` 
+ `type` | Tipo di assenza(ritardo, assenza) | `string` 
+
+## 
+
+### justify:
+```
+"justify":{
+         "date":"05\/11\/2019",
+         "type":"Assenza"
+      }
+```
+ Variabile |  Descrizione | Tipo 
+--|--|--
+ `date` |  Data  | `string` 
+ `type` | Tipo di assenza(ritardo, assenza) | `string` 
