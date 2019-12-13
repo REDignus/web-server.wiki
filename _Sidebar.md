@@ -14,6 +14,7 @@
 * [Media](https://github.com/REDignus/web-server/wiki/API-:-MEDIA)
 * [Voti](https://github.com/REDignus/web-server/wiki/API-:-VOTI)
 * [Ore assenze](https://github.com/REDignus/web-server/wiki/API-:-OREASSENZE)
+* [Assenze](https://github.com/REDignus/web-server/wiki/API-:-ASSENZE)
 
 ***
 ## 4. Aiuto
