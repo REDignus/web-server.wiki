@@ -19,7 +19,7 @@ Tipo di risposta:
  `postREFamilyData` | Si | Dati necessari per il funzionamento _*<sup>1</sup>_ | `Base64` | `"postREFamilyData": "eyWyI8...G5hbWJfX1="` 
  `QuadrimestreFT` | Si | Indica il quadrimestre a cui si vuole fare riferimento | `string` | `"QuadrimestreFT": "FT01"` 
  `StudentId` | Si | Indica l'array dello studente a cui si vuole fare riferimento _*<sup>2</sup>_ | `Array` | Vedi punto *<sup>2</sup> 
- `cookies` | Si | Cookies generati nella sessione | `Base64` | 
+ `cookies` | Si | Cookies generati nella sessione | `Base64` | `"cookies": "eyJAe8...AHEeghae="`
  `materia` | No | Filtra per materia | `string` | `"materia": "MATEMATICA"`
 
 _*<sup>1</sup> Questo tipo di dati sono obbligatori poiché quando si va a eseguire una richiesta su i server Axios, essi si rifiutano di rispondere almeno che questi dati non siano presenti._
